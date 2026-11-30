@@ -11,4 +11,7 @@ AgentX (Techfest 2026-27) Challenge 1: shopping agent that predicts filters from
 (earliness, accuracy, wrong commits)
 
 ## Team
-Sandeep Kumar
+**Team Name:AOTech
+**Team ID:TM-7C5ADE7B818
+**Team Leader: Shikhar Namdev
+**Members: Aman yadav, Ayush kumar,Sandeep kumar
